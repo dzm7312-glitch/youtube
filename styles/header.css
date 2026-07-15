@@ -1,0 +1,197 @@
+.Search-bar{
+margin-top: 0px;
+display: flex ;
+align-items: center;
+height: 38px;
+flex: 1;
+ font-size: 20px;
+ box-shadow: inset 1px 2px 3px rgba(0, 0,0, 0.1);;
+ border: 1px solid  ;
+ border-color: rgba(188, 183, 183, 0.7);
+ border-radius: 1px;
+width: 0;
+min-width: 0px;
+
+}
+
+.header{
+    height: 57px; 
+    display: flex;
+    flex-direction: row;
+    min-width: 400px;
+position: fixed;
+       background-color:white ;
+       top:0;
+       left:0;
+       right:0;
+       justify-content: space-between;
+       border-bottom: 1px solid rgb(222, 222, 222);
+       z-index: 100;
+}
+.left{
+width: 250px;
+display: flex;
+align-items: center;
+margin-left: 5px;
+ min-width: 100px;
+}
+.ham{
+height: 25px;
+margin-left: 20px;
+margin-right: 20px;
+cursor: pointer;
+}
+.logo{
+    height: 20px;
+    cursor: pointer;
+}
+.center{
+flex:1;
+margin-left: 140px;
+margin-right: 30px;
+
+max-width: 470px;
+justify-content: space-between;
+display: flex;
+align-items: center;
+flex-shrink: 0;
+}
+.right{
+
+align-items: center   ;
+display: flex;
+justify-content: flex-end;
+gap: 14px;
+margin-right: 30px;
+margin-left: auto;
+flex-shrink: 0;
+width: 182px;
+
+
+
+}
+.loop-button .tool,
+.upload-button .tool,
+.apps-button .tool,
+.Notifactions-button .tool{
+    position:absolute;
+    bottom:-40px;
+border-radius: 2px;
+font-size: 12px;
+padding: 8px 8px 8px 8px ;
+background-color: rgba(128, 128, 128, 0.954);
+color:white ;
+opacity: 0;
+transition: opacity 0,15s;
+pointer-events: none;
+}
+.loop-button:hover .tool,
+.upload-button:hover .tool ,
+.apps-button:hover .tool ,
+.Notifactions-button:hover .tool 
+ {
+    opacity: 1;
+}
+.mic-button .tool{
+    position:absolute;
+    bottom:-40px;
+border-radius: 2px;
+font-size: 12px;
+padding: 8px 8px 8px 8px ;
+background-color: rgba(128, 128, 128, 0.954);
+color:white ;
+opacity: 0;
+}
+.mic-button:hover .tool{
+    opacity: 1;
+}
+
+
+.loop-button{
+    height: 41.5px;
+    width: 70px;
+    border: 1px solid  ;
+    border-radius: 2px;
+    cursor: pointer;
+ border-color: rgba(188, 183, 183, 0.4);
+    margin-left: -1.2px;
+    position: relative;
+   
+}
+.mic-button{
+    height: 40px;
+    width: 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-left: 5px;
+    background-color: rgba(245, 240, 240, 0.4);
+    flex-shrink: 0;
+}
+.Search-bar::placeholder{
+    padding-left: 13px;
+    font-family: Roboto Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    padding: 8px 15px;
+}
+.mic{
+width: 25px;
+height: 25px;
+padding-top: 5px;
+padding-left: 2px;
+}
+.loop{
+    height: 23px;
+    padding-top:5px ;
+}
+.upload{
+    height: 25px;
+}
+.upload-button{
+    border: 0cap;
+    background-color: white;
+     cursor: pointer;
+}
+.apps{
+    height: 25px;
+}
+.apps-button{
+    border: 0cap;
+    background-color: white;
+     cursor: pointer;
+}
+.Notifactions{
+    height: 25px;
+}
+.Notifactions-button{
+    border: 0cap;
+    background-color: white;
+     cursor: pointer;
+     position: relative;
+}
+.EL-MORGAN{
+    height:30px ;
+    width: 30px;
+    border-radius: 50px;
+}
+.number{
+    height: 11px;
+    width: 12.5px;
+    border-radius: 50px;
+    background-color: rgb(204, 20, 20);
+    color: white;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    right:4px ;
+    top:1.5px ;
+  
+    border:2px solid white;
+}
+.number p {
+font-size: 8px;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,80 @@
+ 
+.thumbnail{
+width: 100% ;
+
+
+}
+
+   
+
+.stats,
+ .author{
+    display: inline-block;
+    color : rgb(96, 96, 96);
+    line-height: 0px;
+ }
+ 
+.video-info p{
+width: 200px;
+margin-top: 0px;
+
+}
+.chanel-picture img{
+border-radius: 50px;
+width: 40px ;
+ height: 40px;
+object-fit: cover;
+align-items: flex-end;
+flex-shrink: 0;
+vertical-align: top;
+display: block;
+}
+.all-videos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 15px;
+  row-gap: 40px;
+padding: 0px 20px 20px 20px;
+  margin-top: 0px;
+}
+
+.video {
+width: 100%;
+}
+
+.video-bottom { 
+  display: grid;
+   grid-template-columns: 40px 1fr;
+  gap: 10px;
+ 
+  margin-top: 15px;
+}
+.title{
+   margin-bottom: 7px; 
+}
+.thum-row{
+  position: relative;
+}
+.video-time{
+  position: absolute;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.87);
+right: 5px;
+  bottom : 8px;
+  font-family:"Roboto";
+  font-size: 12px;
+  padding: 4px 4px 4px 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 1000px) {
+    .all-videos {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+    .all-videos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
